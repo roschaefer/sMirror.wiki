@@ -11,3 +11,4 @@ Die Tag-Tabelle muss als CSV-Datei (**WO?**) hinterlegt werden und der folgenden
 * Im Google Kalender nach dem Format: "REMINDER: ElmexGelee"
 * In der actions.csv die Box (0), dann Farbcodierung (s.u.) und den reminder Namen "ElmexGelee".
 * PROTIPP: Am Besten Reminder-Zeilen ans Ende der Tabelle
+* Farben: 0 = aus; 1 = rot; 2 = grün; 3 = blau; 4 = weiß; 5 = orange(ElmexGelee);
