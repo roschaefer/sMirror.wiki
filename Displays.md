@@ -71,7 +71,7 @@ http://smirrormaster.local/displays/sprueche?kategorie=Musk
   #### Inhalte
   * **Wichtig**: Die Videodateien selbst sind nicht Bestandteil dieses Repositories, sie müssen manuell in das Verzeichnis `slave/displays/video/videos` kopiert werden. Die Zuordnung Videodateien-Kategorien kann unter `slave/displays/assets/src/js/video/videos.js` angepasst werden. Werden mehrere Videodateien für eine Kategorie hinterlegt, wird täglich ein anderes ausgespielt.
 
-* ### Weather
+* ### weather
   Zeigt aktuelle Wetterinformationen sowie einen Niederschlagsradar an.
 
   #### Inhalte
