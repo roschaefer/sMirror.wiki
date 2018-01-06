@@ -1,5 +1,5 @@
 1. Via Github actions.csv bearbeiten
-2. Im gleichen Netzwerk wie der Master sein
+2. Via WLAN mit Netzwerk `sMirrorWifi` verbinden
 3. Folgende Befehle: 
    
    ```
