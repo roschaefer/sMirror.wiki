@@ -14,3 +14,7 @@
    git pull
    ```
 4. Neustarten
+   
+   ```
+   sudo reboot
+   ```
