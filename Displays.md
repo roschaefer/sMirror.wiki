@@ -6,7 +6,7 @@ Der sMirror unterstützt verschiedenen Displays, dynamische Anzeigen von Inhalte
 Sofern vorhanden sind Parameter die zur Konfiguration der Darstellung mit angegeben. Die Parameter sind, sofern nicht anders angegeben, zwingend notwendig. Parameter werden über die URI übergeben. In der Regel sind die URL-Parameter case-sensitive. Beispiel:
 
 ```
-sprueche?kategorie=Musk
+http://smirrormaster.local/displays/sprueche?kategorie=Musk
 ```
 
 * ### calendar
