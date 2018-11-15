@@ -1,1 +1,0 @@
-(CAM INTERN grau: p5, weiß: p4, rot: 3,3v, schwarz: gnd)
